@@ -61,7 +61,9 @@ flowchart TD
 
 - [Marcador HIRO imprimible](hiro.png) · Recurso de seguimiento de 2000 × 2000 píxeles. Conserva visible el margen blanco.
 
-Sin video demostrativo ni registro formal de pruebas de usuario verificados. El marcador y el historial del repositorio sí documentan la experiencia y sus cambios.
+- [Ver video demostrativo de Robot AR](https://ambrosiovaldesbw.github.io/Miportafolio/videos/demostracion-robot-ar.mp4) · Grabación con el marcador original en una entrada de cámara de prueba. AR.js detecta el HIRO y posiciona el robot durante la sesión.
+
+Falta un registro formal de pruebas de usuario. El marcador y el historial del repositorio documentan la experiencia y sus cambios.
 
 ## Resultado y aprendizajes
 
